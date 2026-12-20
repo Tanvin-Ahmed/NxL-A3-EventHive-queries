@@ -1,0 +1,8 @@
+# Local practice and test files. Do not publish these.
+practice-queries.sql
+practice-schema.sql
+schema.sql
+seed.sql
+
+# macOS
+.DS_Store
