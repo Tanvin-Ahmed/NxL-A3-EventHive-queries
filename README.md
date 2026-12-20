@@ -1,4 +1,4 @@
-# EventHive
+# NxL-A3-EventHive-queries
 
 EventHive is a PostgreSQL database for community events and ticket booking. Organizers create events with a seat limit and a ticket price. Users can book one or more tickets for an event. A booking starts as `confirmed` and can later become `cancelled`. Cancelled bookings stay in the history, but they do not count toward ticket sales or revenue.
 
@@ -26,4 +26,3 @@ Attendance is many-to-many: a user can attend many events, and an event can have
 2. Events that have never received a booking
 3. Tech events with available seats on or after 1 February 2027 at 09:00 in Dhaka
 4. Ticket sales and revenue for events with more than two confirmed bookings
-# NxL-A3-EventHive-queries
